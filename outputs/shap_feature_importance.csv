@@ -1,0 +1,14 @@
+Feature,Mean |SHAP value|
+cp,1.5240914
+ca,1.2417568
+thal,1.1764659
+oldpeak,0.86830115
+chol,0.75095636
+sex,0.67354465
+age,0.57098687
+exang,0.48590642
+thalach,0.4827039
+slope,0.31365943
+restecg,0.26048753
+trestbps,0.24540523
+fbs,0.018319393
