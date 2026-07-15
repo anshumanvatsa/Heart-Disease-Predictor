@@ -1,20 +1,14 @@
 # Python
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-.Python
-*.egg-info/
-dist/
-build/
+*.pyc
 .env
-.venv
-env/
 venv/
+*.pkl
 
-# Jupyter
-.ipynb_checkpoints/
+# Node
+node_modules/
+dist/
+.env
 
-# OS
-.DS_Store
-Thumbs.db
+# Models (too large for git — use Git LFS or rebuild on deploy)
+backend/models/*.pkl

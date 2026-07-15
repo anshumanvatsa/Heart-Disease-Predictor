@@ -1,0 +1,6 @@
+{
+  "name": "HeartSense AI",
+  "description": "A stunning, premium medical AI web application for heart disease prediction and SHAP explainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
