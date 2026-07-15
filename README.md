@@ -2,10 +2,13 @@
 
 > A machine learning pipeline that compares 4 classification models for predicting heart disease — with SHAP-based explainability to understand *why* the model makes each prediction.
 
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-HeartSense%20AI-ef4444?style=for-the-badge)](https://frontend-pied-gamma-56.vercel.app)
+
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-green)
 ![SHAP](https://img.shields.io/badge/SHAP-Explainability-purple)
+![Vercel](https://img.shields.io/badge/Deployed-Vercel-black?logo=vercel&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ---
