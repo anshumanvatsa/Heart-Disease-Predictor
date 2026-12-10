@@ -2,7 +2,7 @@
 
 > A machine learning pipeline that compares 4 classification models for predicting heart disease — with SHAP-based explainability to understand *why* the model makes each prediction.
 
-[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-HeartSense%20AI-ef4444?style=for-the-badge)](https://frontend-pied-gamma-56.vercel.app)
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-HeartSense%20AI-ef4444?style=for-the-badge)](https://github.com/anshumanvatsa/Heart-Disease-Predictor#-deployment)
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikit-learn&logoColor=white)
@@ -140,6 +140,11 @@ jupyter notebook heart_disease_prediction.ipynb
 ```
 
 ---
+
+## 🚀 Deployment
+
+- **Frontend** (`frontend/`): Vercel, root directory `frontend`. Set `VITE_API_URL` to the backend URL. Without it the app runs in demo mode.
+- **Backend** (`backend/`): Render, via `render.yaml`. The build step runs `train_models.py`, which trains all 4 models from `data/heart.csv`, so no `.pkl` files need to be committed.
 
 ## 📈 Output Figures
 
