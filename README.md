@@ -2,7 +2,7 @@
 
 > A machine learning pipeline that compares 4 classification models for predicting heart disease — with SHAP-based explainability to understand *why* the model makes each prediction.
 
-[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-HeartSense%20AI-ef4444?style=for-the-badge)](https://github.com/anshumanvatsa/Heart-Disease-Predictor#-deployment)
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-HeartSense%20AI-ef4444?style=for-the-badge)](https://heart-disease-predictor-bice.vercel.app)
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikit-learn&logoColor=white)
